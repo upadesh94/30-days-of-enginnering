@@ -1,4 +1,4 @@
-a = []
+a = [10, 25, 8, 40, 15]
 max_number = float("-inf")
 
 if not a:
